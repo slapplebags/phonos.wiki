@@ -1,4 +1,9 @@
-example extension_custom.conf
+Install commands:
+sudo yum install nodejs npm
+npm install --global sonos-cli
+
+
+example extension_custom.conf / extensions_override_freepbx.conf:
 exten => 5555555555,1,Set(__FROM_DID=${EXTEN})
 exten => 5555555555,n,System(/etc/asterisk/agi/sonos_pause.sh)
 same => n,Set(CHANNEL(hangup_handler_push)=hdlr1,s,1);
