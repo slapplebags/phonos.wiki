@@ -5,7 +5,7 @@ npm install --global sonos-cli
 
 example extension_custom.conf / extensions_override_freepbx.conf:
 
-[i need to look this up]
+[ext-did-0002]
 ;;this will run the script on call hangup
 exten => 5555555555,1,Set(__FROM_DID=${EXTEN})
 exten => 5555555555,n,System(/etc/asterisk/agi/sonos_pause.sh)
